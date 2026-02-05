@@ -1,0 +1,81 @@
+body 
+{
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+    background-color: #f4f4f9;
+}
+
+.todo-container 
+{
+    background: white;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    width: 300px;
+}
+
+.input-group 
+{
+    display: flex;
+    gap: 5px;
+}
+
+input 
+{
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+ul 
+{
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+li 
+{
+    background: #fff;
+    border-bottom: 1px solid #eee;
+    padding: 10px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.completed 
+{
+    text-decoration: line-through;
+    color: #008000;
+}
+
+.delete-btn 
+{
+    background: #ff5c5c;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* The specific styling for your Add button */
+.add-btn {
+    background-color: #4CAF50; /* standard green colour */
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s; /* Makes the color change smooth */
+}
+
+/* This changes the color when you hover your mouse over it */
+.add-btn:hover {
+    background-color: #45a049; /* A slightly darker green */
+}
