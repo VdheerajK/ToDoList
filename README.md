@@ -15,7 +15,7 @@ A clean, responsive, and functional To-Do List web application built as a practi
 
 ## 📂 Project Structure
 ```text
-todo_list/
+ToDoList/
 │
 ├── index.html   # Main structure of the app
 ├── style.css    # All visual styling and layout
